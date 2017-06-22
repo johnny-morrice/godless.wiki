@@ -1,4 +1,4 @@
-# Godless is a peer to peer database
+# Godless is a peer-to-peer database
 
 You don't protect your data by storing it on a physically isolated host.  Instead, you protect it WITH MATHS.
 
