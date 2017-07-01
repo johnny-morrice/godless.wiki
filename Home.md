@@ -32,8 +32,6 @@ Generate a new key:
 godless key gen
 ```
 
-The last has a glitch at the moment: you can only have one private key!  Shall be fixed in the next release.  You can add more public keys by editing `$HOME/.godless.json`
-
 Run a server
 
 ```
