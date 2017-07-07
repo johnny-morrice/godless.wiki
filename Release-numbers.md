@@ -2,21 +2,21 @@
 
 ## Alpha 18
 
-* Query console
+### Query console
 
 I'm beginning work on a [demo app](https://github.com/johnny-morrice/pkgthing) on top of Godless and the idea of reflecting on the app domain by sending `godless query plumbing` commands was dreadful.
 
-* Index tracks rows
+### Index tracks rows
 
 The index only currently tracks Tables.  This won't scale for the demo I have in mind.
 
-* Dirty tracker for memory image writes
+### Dirty tracker for memory image writes
 
 If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pulsing should only occur under load.
 
-* Unit tests for packages with poor coverage
+### Unit tests for packages with poor coverage
 
-* Basic functional tests for services package and root package.
+### Basic functional tests for services package and root package.
 
 ## What do release numbers mean
 
