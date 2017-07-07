@@ -24,8 +24,6 @@ It's very early days for Godless and so I'd rather spend more energy on adding f
 
 Each Alpha release should be assumed to be incompatible with any other.
 
-I'm getting a nice rhythm where I do an alpha release weekly.  I'd like to keep this up but it isn't set in stone.
-
 ## Beta and semver
 
 Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
