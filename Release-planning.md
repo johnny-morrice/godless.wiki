@@ -1,5 +1,15 @@
 # Godless release planning
 
+## What do release numbers mean?
+
+It's very early days for Godless and so I'd rather spend more energy on adding features right now, rather than worrying about backwards compatibility for an audience that does not actually exist. :)
+
+Each Alpha release should be assumed to be incompatible with any other.
+
+## Beta and semver
+
+Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
+
 ## Alpha 18
 
 ### Query console
@@ -17,13 +27,3 @@ If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pu
 ### Unit tests for packages with poor coverage
 
 ### Basic functional tests for services package and root package.
-
-## What do release numbers mean?
-
-It's very early days for Godless and so I'd rather spend more energy on adding features right now, rather than worrying about backwards compatibility for an audience that does not actually exist. :)
-
-Each Alpha release should be assumed to be incompatible with any other.
-
-## Beta and semver
-
-Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
