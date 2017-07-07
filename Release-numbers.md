@@ -18,7 +18,7 @@ If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pu
 
 ### Basic functional tests for services package and root package.
 
-## What do release numbers mean
+## What do release numbers mean?
 
 It's very early days for Godless and so I'd rather spend more energy on adding features right now, rather than worrying about backwards compatibility for an audience that does not actually exist. :)
 
