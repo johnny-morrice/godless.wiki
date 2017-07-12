@@ -40,6 +40,10 @@ Rejected in order to release alpha 18 quicker and make time for the demo.
 
 If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pulsing should only occur under load.
 
+### Expose WebService handlers from root package
+
+### Drop gorilla/mux dependency
+
 ### Unit tests for packages with poor coverage
 
 ### Basic functional tests for services package and root package.
