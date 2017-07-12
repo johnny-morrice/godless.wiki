@@ -10,15 +10,29 @@ Each Alpha release should be assumed to be incompatible with any other.
 
 Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
 
+## Alpha 19
+
+Alpha 19 will investigate enhancements and increase performance for the demo.
+
+### Investigate performance boosting ideas
+
+* Memory image tracks namespaces.  Of these ideas, this is the only one where I am already certain it will have a big impact.
+* Index tracks rows.  Index only tracks tables.  We should do more complex indexing.  Also requires more complex query analysis.
+* Improve namespace copy performance
+* Improve namespace iteration performance
+* Reduce transport overhead for index
+
 ## Alpha 18
 
 ### Query console
 
 I'm beginning work on a [demo app](https://github.com/johnny-morrice/pkgthing) on top of Godless and the idea of reflecting on the app domain by sending `godless query plumbing` commands was dreadful.
 
-### Index tracks rows
+### ~~Index tracks rows~~
 
 The index only currently tracks Tables.  This won't scale for the demo I have in mind.
+
+Rejected in order to release alpha 18 quicker and make time for the demo.
 
 ### Dirty tracker for memory image writes
 
