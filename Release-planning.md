@@ -12,7 +12,7 @@ Beta will be achieved when there is exists enough of a program that preserving i
 
 ## Alpha 19
 
-Alpha 19 will increase performance so the demo can track a lot of data.
+Alpha 19 will increase performance so the demo can track a lot of data.  This release may be delayed so that we can actually get the demo :)
 
 ### Performance boosting ideas
 
