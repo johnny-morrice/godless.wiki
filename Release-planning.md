@@ -12,7 +12,7 @@ Beta will be achieved when there is exists enough of a program that preserving i
 
 ## Alpha 19
 
-Alpha 19 will investigate enhancements and increase performance for the demo.
+Alpha 19 will increase performance so the demo can track a lot of data.
 
 ### Investigate performance boosting ideas
 
