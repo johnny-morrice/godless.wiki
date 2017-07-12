@@ -22,7 +22,7 @@ These all require investigation.  Should make before/after charts and see if the
 * Index tracks rows.  Index currently only tracks tables.  We should do more complex indexing to enable faster lookup.  This also requires more complex query analysis and is likely to be expensive.
 * Improve namespace copy performance
 * Improve namespace iteration performance
-* Reduce transport overhead for index
+* Reduce bandwidth use for downloading index from IPFS.
 
 ## Alpha 18
 
