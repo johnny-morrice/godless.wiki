@@ -19,7 +19,7 @@ Alpha 19 will increase performance so the demo can track a lot of data.  This re
 These all require investigation.  Should make before/after charts and see if the change is worth it.  There has not been much effort to make the current design fast, so it has the advantage of being quite simple (or basic perhaps :))
 
 * Memory image tracks namespaces.  Of these ideas, this is the only one where I am already certain it will have a big impact.
-* Index tracks rows.  Index only tracks tables.  We should do more complex indexing.  Also requires more complex query analysis.
+* Index tracks rows.  Index currently only tracks tables.  We should do more complex indexing to enable faster lookup.  This also requires more complex query analysis and is likely to be expensive.
 * Improve namespace copy performance
 * Improve namespace iteration performance
 * Reduce transport overhead for index
