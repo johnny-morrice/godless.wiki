@@ -46,12 +46,6 @@ Since we use a relatively grown up approach to parsing, this should not be too d
 
 I'm beginning work on a [demo app](https://github.com/johnny-morrice/pkgthing) on top of Godless and the idea of reflecting on the app domain by sending `godless query plumbing` commands was dreadful.
 
-### ~~Index tracks rows~~
-
-The index only currently tracks Tables.  This won't scale for the demo I have in mind.
-
-Rejected in order to release alpha 18 quicker and make time for the demo.
-
 ### Dirty tracker for memory image writes
 
 If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pulsing should only occur under load.
