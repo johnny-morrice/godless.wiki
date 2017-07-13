@@ -10,9 +10,9 @@ Each Alpha release should be assumed to be incompatible with any other.
 
 Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
 
-## Alpha 19
+## Alpha 20
 
-Alpha 19 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
+Alpha 20 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
 
 ### Performance boosting ideas
 
@@ -23,6 +23,22 @@ These all require investigation.  Should make before/after charts and see if the
 * Improve namespace copy performance
 * Improve namespace iteration performance
 * Reduce bandwidth use for downloading index from IPFS.  The obvious way is to make the index smaller somehow, but we could also try a tighter integration with IPFS.
+
+## Alpha 19
+
+At alpha 18, making the demo will be a little painful but doable.  Alpha 19 will make the Godless API more friendly to enable cleaner code in the demo.
+
+### One shot support
+
+A lot of stuff in Godless is written from the perspective of a long running server.  Should investigate any API improvements for the case of calling Godless directly from a transient user process.
+
+### Expose WebService handlers from root package
+
+This will allow the demo to embed godless and provide a service interface.
+
+### Parametrised queries
+
+Since we use a relatively grown up approach to parsing, this should not be too difficult.  Need to add a placeholder ('?') to the grammar.  The AST type for literals will be modified so it could be a placeholder.  These placeholders will also contain source code line and character position, so they can be ordered.  At query compile time, swap the placeholders for given parameters.
 
 ## Alpha 18
 
@@ -39,12 +55,6 @@ Rejected in order to release alpha 18 quicker and make time for the demo.
 ### Dirty tracker for memory image writes
 
 If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pulsing should only occur under load.
-
-### Expose WebService handlers from root package
-
-### Parametrised queries
-
-Since we use a relatively grown up approach to parsing, this should not be too difficult.  Need to add a placeholder ('?') to the grammar.  The AST type for literals will be modified so it could be a placeholder.  These placeholders will also contain source code line and character position, so they can be ordered.  At query compile time, swap the placeholders for given parameters.
 
 ### Drop gorilla/mux dependency
 
