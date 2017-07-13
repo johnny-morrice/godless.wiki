@@ -28,6 +28,10 @@ These all require investigation.  Should make before/after charts and see if the
 
 At alpha 18, making the demo will be a little painful but doable.  Alpha 19 will make the Godless API more friendly to enable cleaner code in the demo.
 
+### Regex/wildcard string search
+
+Up to alpha 18 only provides exact match or not-exact match searches.  We must provide wildcards and regex so that people can find packages and versions.
+
 ### One shot support
 
 A lot of stuff in Godless is written from the perspective of a long running server.  Should investigate any API improvements for the case of calling Godless directly from a transient user process.
@@ -51,8 +55,6 @@ I'm beginning work on a [demo app](https://github.com/johnny-morrice/pkgthing) o
 If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pulsing should only occur under load.
 
 ### Drop gorilla/mux dependency
-
-### Regex/wildcard string search
 
 ### Unit tests for packages with poor coverage
 
