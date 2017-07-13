@@ -32,6 +32,10 @@ At alpha 18, making the demo will be a little painful but doable.  Alpha 19 will
 
 Up to alpha 18 only provides exact match or not-exact match searches.  We must provide wildcards and regex so that people can find packages and versions.
 
+### String difference search
+
+Would be very nice to have a string-difference search function.  So that people can search for things they don't exactly know the name of.
+
 ### One shot support
 
 A lot of stuff in Godless is written from the perspective of a long running server.  Should investigate any API improvements for the case of calling Godless directly from a transient user process.
