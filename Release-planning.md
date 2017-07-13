@@ -42,6 +42,10 @@ If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pu
 
 ### Expose WebService handlers from root package
 
+### Parametrised queries
+
+Since we use a relatively grown up approach to parsing, this should not be too difficult.  Need to add a placeholder ('?') to the grammar.  The AST type for literals will be modified so it could be a placeholder.  These will also track source code position, so they can be ordered.  At query compile time, swap the placeholders for given parameters.
+
 ### Drop gorilla/mux dependency
 
 ### Unit tests for packages with poor coverage
