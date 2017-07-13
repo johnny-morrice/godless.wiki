@@ -52,6 +52,8 @@ If you've run alpha 17 you'll have noticed the periodic writes to IPFS.  This pu
 
 ### Drop gorilla/mux dependency
 
+### Regex/wildcard string search
+
 ### Unit tests for packages with poor coverage
 
 ### Basic functional tests for services package and root package.
