@@ -6,8 +6,6 @@ With Godless, yon't protect your data by storing it on a physically isolated hos
 
 Launch a server, and `godless query console` to run these examples:
 
-Upload some data and sign it:
-
 ```
 > join books rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
 
