@@ -67,7 +67,7 @@ Each "value" in the Entry is called a Point (after data-point).  Every Point mai
 Run
 
 ```
-$ godless key init
+$ godless init
 ```
 
 To generate a new private key.  The key fingerprint will be printed, and you should use it in the next example:
