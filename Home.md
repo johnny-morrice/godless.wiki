@@ -118,6 +118,6 @@ Run a public server:
 godless store server --public --topics=my-godless-thing
 ```
 
-Godless maintains an index of all data in the network.  A public server will sync with anyone else using the same channel.  The default behaviour is only to sync indexes with those for whom you have a public key. (Index entries are signed).
+Godless maintains an index of all data in the network.  A public server will sync with anyone else using the same topic.  The default behaviour is only to sync indexes with those for whom you have a public key.
 
 
