@@ -64,7 +64,11 @@ Each "value" in the Entry is called a Point (after data-point).  Every Point mai
 > join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
 ```
 
-This command creates two Entries, with two points each: "EL James" and "Don't wanna know".  Each point is signed with the key with fingerprint "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec".  These entries are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption.
+This command creates two Entries, with two points each: "EL James" and "Don't wanna know".  
+
+Each of those points is signed with the key with fingerprint "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec". 
+
+One entry is created for each, with the names "authorName" and "publisher", respectively.  These are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption.
 
 ## Other commands
 
