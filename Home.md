@@ -47,7 +47,7 @@ The godless data model concerns these concepts:
 The world of data is called a Namespace.  The Namespace is composed of Tables.  Every query must specify the table, e.g.:
 
 ```
-select books
+> select books
 ```
 
 is a valid query that selects everything in the "books" table.
@@ -55,7 +55,7 @@ is a valid query that selects everything in the "books" table.
 Tables are composed of rows.  Each row has a Row Key.  In a query, the Row Key is denoted `@key`.
 
 ```
-select books where str_eq(@key, "book100")
+> select books where str_eq(@key, "book100")
 ```
 
 Will select any books in the books table, in row "book100".
@@ -80,38 +80,42 @@ This command creates two Entries, with two points each: "EL James" and "Don't wa
 
 Each of those points is signed with the key with fingerprint `QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec`.
 
-One entry is created for each, with the names "authorName" and "publisher", respectively.  These are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption.
+One entry is created for each, with the names "authorName" and "publisher", respectively.  These are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption:
 
-## Other commands
+```
+> select books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec"
+```
+
+## Useful CLI commands
 
 Initialize your system:
 
 ```
-godless init
+$ godless init
 ```
 
 Generate a new key:
 
 ```
-godless key gen
+$ godless key gen
 ```
 
 List keys:
 
 ```
-godless key list
+$ godless key list
 ```
 
 Run a server
 
 ```
-godless store server
+$ godless store server
 ```
 
 Run a peer to peer server
 
 ```
-godless store server --topics=my-godless-thing
+$ godless store server --topics=my-godless-thing
 ```
 
 Data will be shared with trusted peers also using the topic "my-godless-thing".
@@ -119,9 +123,15 @@ Data will be shared with trusted peers also using the topic "my-godless-thing".
 Run a public server:
 
 ```
-godless store server --public --topics=my-godless-thing
+$ godless store server --public --topics=my-godless-thing
 ```
 
 Godless maintains an index of all data in the network.  A public server will sync with anyone else using the same topic.  The default behaviour is only to sync indexes with those for whom you have a public key.
+
+Send low-level commands:
+
+```
+$ godless query plumbing --reflect head
+```
 
 
