@@ -7,9 +7,9 @@ With Godless, yon't protect your data by storing it on a physically isolated hos
 Launch a server, and `godless query console` to run these examples:
 
 ```
-> join books rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
+> join cars rows (@key=car20, driver="Driver X")
 
-> select books where str_eq(@key, "book50")
+> select cars where str_eq(@key, "car20")
 ```
 
 ## Data model
