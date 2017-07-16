@@ -9,7 +9,7 @@ Launch a server, and `godless query console` to run these examples:
 Upload some data and sign it:
 
 ```
-> join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don'\''t wanna know")
+> join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
 
 > select books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" where str_eq(@key, "book50")
 ```
