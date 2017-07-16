@@ -1,22 +1,56 @@
 # Godless is a peer-to-peer database
 
-You don't protect your data by storing it on a physically isolated host.  Instead, you protect it WITH MATHS.
+With Godless, yon't protect your data by storing it on a physically isolated host.  Instead, you protect it using strong cryptography.
 
-## Example queries
+## First, some examples
+
+Launch a server, and `godless query console` to run these examples:
 
 Upload some data and sign it:
 
 ```
-godless query plumbing --query 'join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don'\''t wanna know")'
+> join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don'\''t wanna know")
+
+> select books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" where str_eq(@key, "book50")
 ```
 
-Select some data if it matches the signature and the where clause:
+The signatures here are base58 encoded hashes of your public key.
+
+## Data model
+
+The godless data model concerns these concepts:
+
+* Namespace
+* Table
+* Row
+* Entry
+* Point
+
+The world of data is called a Namespace.  The Namespace is composed of Tables.  Every query must specify the table, e.g.:
 
 ```
-godless query plumbing --query 'select books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec"'
+select books
 ```
 
-The signatures there are base58 encoded hashes of your public key.
+is a valid query that selects everything in the "books" table.
+
+Tables are composed of rows.  Each row has a Row Key.  In a query, the Row Key is denoted `@key`.
+
+```
+select books where str_eq(@key, "book100")
+```
+
+Will select any books in the books table, in row "book100".
+
+Rows are themselves composed of Entries.  You can visualise an Entry as a key, value pair.  However, godless permits multiple values per key.  Peers can create the same entry, with different values and this will not cause a conflict.  Now, you might be thinking "What would stop someone from trashing my data".  That's where the cryptography comes into play.
+
+Each "value" in the Entry is called a Point (after data-point).  Every Point maintains a list of signatures.  When you ask your server to join data to the namespace, you may specify a key with which the data will be signed.  When selecting data, you can also specify a key which is used to filter results.  In this manner, only you have control of your data, despite it living amongst everyone else's data.
+
+```
+> join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
+```
+
+This command creates two Entries, with two points each: "EL James" and "Don't wanna know".  Each point is signed with the key with fingerprint "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec".  These entries are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption.
 
 ## Other commands
 
@@ -30,6 +64,12 @@ Generate a new key:
 
 ```
 godless key gen
+```
+
+List keys:
+
+```
+godless key list
 ```
 
 Run a server
