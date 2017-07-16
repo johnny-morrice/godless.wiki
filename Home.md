@@ -12,8 +12,6 @@ Launch a server, and `godless query console` to run these examples:
 > select books where str_eq(@key, "book50")
 ```
 
-The signatures here are base58 encoded hashes of your public key.
-
 ## Data model
 
 The godless data model concerns these concepts:
