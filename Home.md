@@ -74,7 +74,7 @@ To generate a new private key.  The key fingerprint will be printed, and you sho
 
 This command creates two Entries, with two points each: "EL James" and "Don't wanna know".  
 
-Each of those points is signed with the key with fingerprint "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec". 
+Each of those points is signed with the key with fingerprint `QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec`.
 
 One entry is created for each, with the names "authorName" and "publisher", respectively.  These are stored in the row "book50".  And that row stored in the table "books".  Since this data is signed, you can share it with a global namespace without fear of corruption.
 
