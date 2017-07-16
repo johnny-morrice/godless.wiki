@@ -4,7 +4,13 @@ With Godless, yon't protect your data by storing it on a physically isolated hos
 
 ## First, some examples
 
-Launch a server:
+Run ipfs:
+
+```
+$ ipfs daemon --offline
+```
+
+Launch a Godless server:
 
 ```
 $ godless store server
@@ -12,7 +18,9 @@ $ godless store server
 
 In a different terminal, open up the console:
 
+```
 $ godless query console
+```
 
 Now you can type these queries:
 
