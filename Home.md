@@ -60,6 +60,14 @@ Rows are themselves composed of Entries.  You can visualise an Entry as a key, v
 
 Each "value" in the Entry is called a Point (after data-point).  Every Point maintains a list of signatures.  When you ask your server to join data to the namespace, you may specify a key with which the data will be signed.  When selecting data, you can also specify a key which is used to filter results.  In this manner, only you have control of your data, despite it living amongst everyone else's data.
 
+Run
+
+```
+$ godless key init
+```
+
+To generate a new private key.  The key fingerprint will be printed, and you should use it in the next example:
+
 ```
 > join books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec" rows (@key=book50, authorName="EL James", publisher="Don't wanna know")
 ```
