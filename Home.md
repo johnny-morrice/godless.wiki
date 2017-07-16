@@ -4,7 +4,13 @@ With Godless, yon't protect your data by storing it on a physically isolated hos
 
 ## First, some examples
 
-Launch a server, and `godless query console` to run these examples:
+Launch a server:
+
+```
+$ godless store server
+```
+
+Now run `godless query console` to type these queries:
 
 ```
 > join cars rows (@key=car20, driver="Driver X")
