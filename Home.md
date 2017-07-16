@@ -2,6 +2,10 @@
 
 With Godless, yon't protect your data by storing it on a physically isolated host.  Instead, you protect it using strong cryptography.
 
+## Installation
+
+If you don't have godless and IPFS installed, check the [releases page](https://github.com/johnny-morrice/godless/releases).
+
 ## First, some examples
 
 Run ipfs:
