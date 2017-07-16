@@ -110,6 +110,8 @@ Run a peer to peer server
 godless store server --topics=my-godless-thing
 ```
 
+Data will be shared with trusted peers also using the topic "my-godless-thing".
+
 Run a public server:
 
 ```
