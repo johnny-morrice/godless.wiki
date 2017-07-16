@@ -10,7 +10,11 @@ Launch a server:
 $ godless store server
 ```
 
-Now run `godless query console` to type these queries:
+In a different terminal, open up the console:
+
+$ godless query console
+
+Now you can type these queries:
 
 ```
 > join cars rows (@key=car20, driver="Driver X")
