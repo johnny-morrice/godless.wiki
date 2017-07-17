@@ -12,7 +12,7 @@ Godless will always be a small system.  There will some small feature additions 
 
 ## v0.20.0
 
-Alpha 20 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
+v0.20.0 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
 
 ### Performance boosting ideas
 
@@ -26,11 +26,15 @@ These all require investigation.  Should make before/after charts and see if the
 
 ## v0.19.0
 
-At alpha 18, making the demo will be a little painful but doable.  Alpha 19 will make the Godless API more friendly to enable cleaner code in the demo.
+At alpha 18, making the demo will be a little painful but doable.  v0.19.0 will make the Godless API more friendly to enable cleaner code in the demo.
 
 ### Regex/wildcard string search
 
 Up to alpha 18 only provides exact match or not-exact match searches.  We must provide wildcards and regex so that people can find packages and versions.
+
+### User functions
+
+It should be possible to add new matcher functions into godless.  Functions need a clean, simple, API and an easy way to hook them into the system via the root package.
 
 ### String difference search
 
