@@ -2,7 +2,9 @@
 
 ## What do release numbers mean?
 
-Godless uses [Semantic Versioning](http://semver.org/)
+Godless uses [Semantic Versioning](http://semver.org/).
+
+Early versions used a simpler scheme with a single integer to denote versions (partly to scare people away from trying unstable software :)
 
 ## Beta
 
