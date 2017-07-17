@@ -2,15 +2,15 @@
 
 ## What do release numbers mean?
 
-It's very early days for Godless and so I'd rather spend more energy on adding features right now, rather than worrying about backwards compatibility for an audience that does not actually exist. :)
+Godless uses [Semantic Versioning](http://semver.org/)
 
-Each Alpha release should be assumed to be incompatible with any other.
+## Beta
 
-## Beta and semver
+Beta will be achieved in release v0.19.0.
 
-Beta will be achieved when there is exists enough of a program that preserving its behaviour would be useful.    Therefore hitting beta will mark the adoption of semver.  It is intended that Godless will remain a relatively small system, so this should not take too long.
+Godless will always be a small system.  There will some small feature additions up to and beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have very useful and hardened.
 
-## Alpha 20
+## v0.20.0
 
 Alpha 20 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
 
@@ -24,7 +24,7 @@ These all require investigation.  Should make before/after charts and see if the
 * Improve namespace iteration performance
 * Reduce bandwidth use for downloading index from IPFS.  The obvious way is to make the index smaller somehow, but we could also try a tighter integration with IPFS.
 
-## Alpha 19
+## v0.19.0
 
 At alpha 18, making the demo will be a little painful but doable.  Alpha 19 will make the Godless API more friendly to enable cleaner code in the demo.
 
@@ -48,7 +48,7 @@ This will allow the demo to embed godless and provide a service interface.
 
 Since we use a relatively grown up approach to parsing, this should not be too difficult.  Need to add a placeholder ('?') to the grammar.  The AST type for literals will be modified so it could be a placeholder.  These placeholders will also contain source code line and character position, so they can be ordered.  At query compile time, swap the placeholders for given parameters.
 
-## Alpha 18
+## Alpha 18 (v0.18.0)
 
 ### Query console
 
