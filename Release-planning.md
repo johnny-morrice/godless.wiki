@@ -46,9 +46,11 @@ Would be very nice to have a string-difference search function.  So that people 
 
 A lot of stuff in Godless is written from the perspective of a long running server.  Should investigate any API improvements for the case of calling Godless directly from a transient user process.
 
-### Expose WebService handlers from root package
+### ~~Expose WebService handlers from root package~~
 
-This will allow the demo to embed godless and provide a service interface.
+~~This will allow the demo to embed godless and provide a service interface.~~
+
+Done in v0.18.0
 
 ### Parametrised queries
 
