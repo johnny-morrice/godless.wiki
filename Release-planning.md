@@ -18,7 +18,7 @@ v0.20.0 will boost performance so the demo can process a lot of data without the
 
 ### Performance boosting ideas
 
-These all require investigation.  Should make before/after charts and see if the change is worth it.  There has not been much effort to make the current design fast, so it has the advantage of being quite simple (or basic perhaps :))
+These all require investigation.  Should make before/after charts and see if the change is worth it.  There has not been much effort to make the current design fast, so it has the advantage of being quite simple (or basic perhaps :)
 
 * Memory image tracks namespaces.  Currently, every call to join data will write to IPFS before returning to the client.  We should instead write the new namespace to the memory image, just like we do for the index now.  However, some people might actually want us to write every piece of data to IPFS, because then we can return a hash pointing to their data.  Through decoupling the IPFS adds from the query-response workflow, finding the hash of the data would become much harder.  It might make sense to have this be configurable via an option on `api.Request`.  Call it `AddNow`?  Of these ideas, this is the only one where I am already certain it will have a big impact.
 * Index tracks rows.  Index currently only tracks tables.  We should do more complex indexing to enable faster lookup.  This also requires more complex query analysis and is likely to be expensive wrt development time.
