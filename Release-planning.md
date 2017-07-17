@@ -8,7 +8,7 @@ Godless uses [Semantic Versioning](http://semver.org/)
 
 Beta will be achieved in release v0.19.0.
 
-Godless will always be a small system.  There will some small feature additions up to and beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have very useful and hardened.
+Godless will always be a small system.  There will some small feature additions up to and beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
 
 ## v0.20.0
 
