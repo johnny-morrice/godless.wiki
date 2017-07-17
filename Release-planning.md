@@ -10,7 +10,7 @@ Early versions used a simpler scheme with a single integer to denote versions (p
 
 Beta will be achieved in release v0.19.0.
 
-Godless will always be a small system.  There may be some small additions up to and beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
+Godless will always be a small system.  There may be some small additions beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
 
 ## v0.20.0
 
