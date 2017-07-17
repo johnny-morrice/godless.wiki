@@ -1,6 +1,6 @@
 All data in Godless is a CRDT.  Anything can be joined without conflict.
 
-However, as data is added incrementally, and stored at different sites, you might not see all the data at once.
+However, as data is added incrementally, and stored at different physical locations within IPFS, you might not see all the data at once.
 
 However, you can control which data is joined by using a query.
 
