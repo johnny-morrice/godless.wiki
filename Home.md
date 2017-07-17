@@ -86,6 +86,34 @@ One entry is created for each, with the names "authorName" and "publisher", resp
 > select books signed "QmdLPjSq1RprujGUuH3ATYe4zifEtDRR6LtxMtDqsAfyec"
 ```
 
+## Deleting an item
+
+With a CRDT you can never really delete data.  However, you can write a tombstone to show that data has been deleted.
+
+Add a new row:
+
+```
+> join persons rows (@key=person1, name="Jim", status="alive")
+```
+
+Delete the row:
+
+```
+> join persons rows (@key=person1, status="dead")
+```
+
+Is Jim dead?
+
+```
+> select persons where and(str_eq(@key, "person1"), str_eq(status, "dead"))
+
+--------------------------------------
+| Table   | Row     | Entry  | Point |
+--------------------------------------
+| persons | person1 | status | dead  |
+--------------------------------------
+```
+
 ## Useful CLI commands
 
 Initialize your system:
