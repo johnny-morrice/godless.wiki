@@ -16,8 +16,6 @@ Godless will always be a small system.  There may be some small additions beyond
 
 v0.21.0 will look into expanding use cases for Godless.
 
-Godless should be embeddable.
-
 It would be very nice to use godless in a short lived process (think apt-cache) rather than in a long running one (think bittorrent)
 
 I am not at all sure how well this would work, but the following tools are not hard to write and will be revealing:
