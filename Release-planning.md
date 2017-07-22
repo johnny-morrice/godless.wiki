@@ -8,7 +8,7 @@ Early versions used a simpler scheme with a single integer to denote versions (p
 
 ## Beta
 
-Beta will be achieved in release v0.19.0.
+Beta will be achieved around the 0.2*.0 mark.
 
 Godless will always be a small system.  There may be some small additions beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
 
@@ -42,7 +42,9 @@ Up to alpha 18 only provides exact match or not-exact match searches.  We must p
 
 Would be very nice to have a string-difference search function.  So that people can search for things they don't exactly know the name of.
 
-### One shot support
+### ~~One shot support~~
+
+Delayed until the future.
 
 A lot of stuff in Godless is written from the perspective of a long running server.  Should investigate any API improvements for the case of calling Godless directly from a transient user process.
 
