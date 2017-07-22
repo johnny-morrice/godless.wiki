@@ -1,3 +1,37 @@
+# How does Godless compare to other decentralized databases?
+
+Godless is a simple system!  We don't do clustering, or consensus.  What we do attempt to provide is a solid system for simple apps.
+
+Sometimes you don't want to take over the world, you just want to copy your app domain data from point A to points B through Z without having to rent a bunch of servers.  Godless aims to let you do that without too much fuss.
+
+TLDR; godless provides lot less than BigchainDB, but more than a basic key-value storage.
+
+# Is there a documented protocol?
+
+No!  Frankly I'd like to keep the protocol simple enough that we can describe it in this FAQ:
+
+Briefly, godless maintains an index of all data in the system.  This is called the Index.
+
+The actual data is distributed around IPFS.  These are called Namespaces.
+
+Indexes and namespaces are CRDT structures which means they can always merged without conflict.  So any peer can add anything, and it will all be okay.
+
+Your data consistency is ensured through public key cryptography.
+
+Indexes are updated by taking the hash of an index and sending it over pubsub.
+
+# How is performance achieved.
+
+Concurrency, caching, and choice of tooling.
+
+We maintain a fast mmapped cache that allows godless to wrap around some of the problems in IPFS (slow performance, some sequential processing).
+
+Godless is concurrent, and provides options to tweak aspects of its parallel runtime behaviour.  This is not something we will compromise on.
+
+Godless is written in Go.  Now go is not C++, and it's not Rust, but with Go it is easier to write fast code than it would be in scripting languages.
+
+*This much is true today, but at this early stage (I write at 0.18.1), some things remain a little slow (although you can do many slow things in parallel).  Performance work is planned for 0.20.0.*
+
 # What do release numbers mean?
 
 Godless uses [Semantic Versioning](http://semver.org/).
