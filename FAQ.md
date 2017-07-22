@@ -10,15 +10,17 @@ TLDR; godless aims to provide a lot less than BigchainDB, but enough to be worka
 
 Frankly I'd like to keep the protocol simple enough that we can describe it in this FAQ.
 
-Briefly, godless maintains an index of all data in the system.  This is called the Index.
+Godless maintains an index of all data in the system.  This is called the Index.
 
-The actual data is distributed around IPFS.  These are called Namespaces.
+The actual data is distributed around IPFS.  These data blobs are called Namespaces.
 
 Indexes and namespaces are CRDT structures which means they can always merged without conflict.  So any peer can add anything, and it will all be okay.
 
 Your data consistency is ensured through public key cryptography.
 
 Indexes are updated by taking the hash of an index and sending it over pubsub.
+
+All data on the wire or in IPFS is represented using protocol buffers.
 
 # How is performance?
 
