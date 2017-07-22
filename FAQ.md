@@ -2,7 +2,7 @@
 
 Godless is a simple system!  We don't do clustering, or consensus.  What we do attempt to provide is a solid system for simple apps.
 
-Sometimes you don't want to take over the world, you just want to copy your app domain data from point A to points B through Z without having to rent a bunch of servers.  Godless aims to let you do that without too much fuss.
+Sometimes you don't want to take over the world, you just want to copy your share app domain data from point A to points B through Z without having to rent a bunch of servers.  Godless aims to let you do that without too much fuss.
 
 TLDR; godless aims to provide a lot less than BigchainDB, but more than a basic key-value storage.
 
