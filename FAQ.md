@@ -20,15 +20,13 @@ Your data consistency is ensured through public key cryptography.
 
 Indexes are updated by taking the hash of an index and sending it over pubsub.
 
-# How is performance achieved.
-
-Concurrency, caching, and choice of tooling.
+# How is performance?
 
 We maintain a fast mmapped cache that allows godless to wrap around some of the problems in IPFS (slow performance, some sequential processing).
 
 Godless is concurrent, and provides options to tweak aspects of its parallel runtime behaviour.  This is not something we will compromise on.
 
-Godless is written in Go.  Now go is not C++, and it's not Rust, but with Go it is easier to write fast code than it would be in scripting languages.
+Godless is written in Go.  Now go is not C++, and it's not Rust, but with Go it is easier to write fast code than it can be in scripting languages.
 
 *This much is true today, but at this early stage (I write at 0.18.1), some things remain a little slow (although you can do many slow things in parallel).  Performance work is planned for 0.20.0.*
 
