@@ -12,6 +12,19 @@ Beta will be achieved around the 0.2*.0 mark.
 
 Godless will always be a small system.  There may be some small additions beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
 
+## v0.21.0
+
+v0.21.0 will look into expanding use cases for Godless.
+
+Godless should be embeddable.
+
+It would be very nice to use godless in a short lived process (think apt-cache) rather than in a long running one (think bittorrent)
+
+I am not at all sure how well this would work, but the following tools are not hard to write and will be revealing:
+
+* One shot index replicator
+* One shot namespace sync (ipfs pin)
+
 ## v0.20.0
 
 v0.20.0 will boost performance so the demo can process a lot of data without the user getting bored.  This release may be delayed so that we can get the demo in the first place :)
