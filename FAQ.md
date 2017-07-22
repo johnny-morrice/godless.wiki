@@ -24,7 +24,7 @@ Indexes are updated by taking the hash of an index and sending it over pubsub.
 
 We maintain a fast mmapped cache that allows godless to wrap around some of the problems in IPFS (slow performance, some sequential processing).
 
-Godless is concurrent, and provides options to tweak aspects of its parallel runtime behaviour.  This is not something we will compromise on.
+Godless is concurrent, and provides options to tweak aspects of its parallel runtime behaviour.
 
 Godless is written in Go.  Now go is not C++, and it's not Rust, but with Go it is easier to write fast code than it can be in scripting languages.
 
