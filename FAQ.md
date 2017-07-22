@@ -8,7 +8,7 @@ TLDR; godless aims to provide a lot less than BigchainDB, but enough to be worka
 
 # Is there a documented protocol?
 
-No!  Frankly I'd like to keep the protocol simple enough that we can describe it in this FAQ:
+Frankly I'd like to keep the protocol simple enough that we can describe it in this FAQ.
 
 Briefly, godless maintains an index of all data in the system.  This is called the Index.
 
