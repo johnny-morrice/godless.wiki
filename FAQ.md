@@ -40,6 +40,6 @@ Early versions used a simpler scheme with a single integer to denote versions (p
 
 # Beta
 
-Beta will be achieved around the 0.2*.0 mark.
+It is looking like beta will be achieved around the 0.2*.0 mark.
 
 Godless will always be a small system.  There may be some small additions beyond this point, and maybe some tweaks around how exactly those features are delivered, but you should not expect many new features.  I'd rather concentrate on making what we have useful and hardened.
