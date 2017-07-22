@@ -30,7 +30,7 @@ Godless is concurrent, and provides options to tweak aspects of its parallel run
 
 Godless is written in Go.  Now go is not C++, and it's not Rust, but with Go it is easier to write fast code than it can be in scripting languages.
 
-*This much is true today, but at this early stage (I write at 0.18.1), some things remain a little slow (although you can do slow things in parallel).  Performance work is planned for 0.20.0.*
+*This much is true today, but at this early stage (I write at 0.18.1), some things remain a little slow (although you can do those slow things in parallel).  Performance work is planned for 0.20.0.*
 
 # What do release numbers mean?
 
