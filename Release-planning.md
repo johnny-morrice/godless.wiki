@@ -1,5 +1,7 @@
 # Godless release planning
 
+Check the [releases page](https://github.com/johnny-morrice/godless/releases) to discover the current state of godless.
+
 ## What do release numbers mean?
 
 Godless uses [Semantic Versioning](http://semver.org/).
