@@ -22,8 +22,6 @@ Indexes are updated by taking the hash of an index and sending it over pubsub.
 
 # How is performance?
 
-I like charts, and I promise that there will be charts.
-
 We maintain a fast mmapped cache that allows godless to wrap around some of the problems in IPFS (slow performance, some sequential processing).
 
 Godless is concurrent, and provides options to tweak aspects of its parallel runtime behaviour.  This is not something we will compromise on.
