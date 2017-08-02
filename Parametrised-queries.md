@@ -1,15 +1,15 @@
 In order to securely program Godless, parametrised queries are provided.
 
-Example usages:
+Example usages of the godless/query package:
 
 ```
-query, err := query.Compile("select cars where str_eq(driver, ?)", "Mr Fast")
-```
-
-```
-query, err := query.Compile("select cars where str_eq(??, \"Mr Fast\")", "driver")
+query.Compile("select cars where str_eq(driver, ?)", "Mr Fast")
 ```
 
 ```
-query, err := query.Compile("join ?? rows (@key=rowInAnyTable)", "My table")
+query.Compile("select cars where str_eq(??, \"Mr Fast\")", "driver")
+```
+
+```
+query.Compile("join ?? rows (@key=rowInAnyTable)", "My table")
 ```
